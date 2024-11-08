@@ -14,7 +14,7 @@ All issues:
 
 ![swappy-20241108_114745](https://github.com/user-attachments/assets/ad9aa92a-efb7-4a0e-9434-6cfb6c968ea6)
 
-Individual aspects of each issue, issues like these will be converted to individual issues in future iterations
+Individual aspects of each issue, issues like these will be converted to individual issues in future iterations:
 
 ![swappy-20241108_114013](https://github.com/user-attachments/assets/39ffc75f-48a3-4e41-9ccd-8ca8da9afcfb)
 ![swappy-20241108_114702](https://github.com/user-attachments/assets/9b6c8401-96b1-432e-a086-3bc006a7b325)
