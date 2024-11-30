@@ -12,7 +12,7 @@
 - It was difficult organizing the division of the work, which resulted in bottlenecks.
 - Use of peer programming could make it unclear that someone contributed to parts of the project.
 
-All issues:
+# All issues
 
 ![swappy-20241108_114745](https://github.com/user-attachments/assets/ad9aa92a-efb7-4a0e-9434-6cfb6c968ea6)
 
