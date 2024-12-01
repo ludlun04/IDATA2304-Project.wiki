@@ -6,7 +6,7 @@
 - We are done with the presentation
 
 # What can be improved
-- Issues were too vague, should have been more thought out with a clearer definition of done
+- While we did better than the last sprint, some issues were still too vague, and should have been more thought out with a clearer definition of done
 - Organizing sub-issues in this way made it hard to know what people were working on
 
 # All issues
