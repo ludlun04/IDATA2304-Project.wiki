@@ -1,12 +1,13 @@
 [Back to home](https://github.com/ludlun04/IDATA2304-Project/wiki)
 
-# What went well
+# Retrospective
+## What went well
 - We finished an initial iteration for communication protocol, looks good.
 - Teamwork went well, use of peer programming, feature branches.
 - We have a clear vision for future work.
 - Through examination, as well as trial and error we have gained an understanding of the provided template code.
 
-# What can be improved
+## What can be improved
 
 - The complexity of the task was greater than expected, which resulted in many of the issues being too time consuming. In the future, issues should be smaller. Make sure that they can be solved in one sitting. It also resulted in us not reaching all the spring goals
 - It was difficult organizing the division of the work, which resulted in bottlenecks.
