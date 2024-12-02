@@ -27,7 +27,7 @@ Assigned to 0xEF2003 and ludlun04
 ### Implement Server
 Task assigned to ludlun04 and Nezerpz
 
-## Individual aspects of each issue
+## Individual aspects of each finished issue
 
 ![swappy-20241108_114013](https://github.com/user-attachments/assets/39ffc75f-48a3-4e41-9ccd-8ca8da9afcfb)
 ![swappy-20241108_114702](https://github.com/user-attachments/assets/9b6c8401-96b1-432e-a086-3bc006a7b325)
