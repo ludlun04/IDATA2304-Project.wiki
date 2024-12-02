@@ -11,23 +11,23 @@
 
 # All issues
 ## Describe the protocol
-Task assigned to Ludvik Lund-Hole, Stian Øye Jenssen, Elias Flåte Ekroll
+Task assigned to ludlun04, Grade123, 0xEF2003
 ![image](https://github.com/user-attachments/assets/43344095-eed0-474e-af2f-ea6d9ff576c6)
 
 ## Create command class for control-panel
-Task assigned to Ludvik Lund-Hole, Stian Øye Jenssen
+Task assigned to ludlun04, Grade123
 ![image](https://github.com/user-attachments/assets/34bbfaae-6264-4bf3-975c-ddfbf2e5eafb)
 
 ## Implement Encryption of data
-Task assigned to Henrik Aamot
+Task assigned to Nezerpz
 ![image](https://github.com/user-attachments/assets/6c279800-21fa-4406-a547-0233e063e396)
 
 ## Refactor ControlPanelCommunicationChannel
-Task assigned to Ludvik Lund-Hole, Stian Øye Jenssen, Henrik Aamot
+Task assigned to ludlun04, Grade123, Nezerpz
 ![image](https://github.com/user-attachments/assets/0b2d1657-f963-4dde-8626-94ca0b42adb7)
 
 ## Presentation
-Task assigned to Stian Øye Jenssen
+Task assigned to Grade123
 ![image](https://github.com/user-attachments/assets/ff314ebb-7c52-4df2-815c-48d02b42d350)
 
 ## Extra Points A/B
